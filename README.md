@@ -9,12 +9,12 @@
 
 ### [アルカンティア](docs/arcantia/README.md)
 
-秘された存在の理──三体系の記録　／　Ver 1.1
+秘された存在の理──三体系の記録　／　Ver 1.2
 
 
 ### [ジェネカンドゥル](docs/djenekandur/README.md)
 
-名の動作の記録　／　Ver 1.2
+名の動作の記録　／　Ver 1.3
 
 
 ### [シャオトアガム](docs/shaotoagam/README.md)
@@ -24,7 +24,7 @@
 
 ### [炁氣溟邃](docs/kiki-meisui/README.md)
 
-エネルギーの本質──粲と二軸の記録　／　Ver 1.1
+エネルギーの本質──粲と二軸の記録　／　Ver 1.2
 
 
 ## 利用ガイドライン
