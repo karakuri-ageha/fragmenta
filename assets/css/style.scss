@@ -1,0 +1,10 @@
+---
+---
+
+@import "jekyll-theme-slate";
+
+.site-title-link { text-decoration: none; color: inherit; }
+.series-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.5rem; }
+.series-nav a { color: #fff; text-decoration: underline; }
+#main_content table { display: block; max-width: 100%; overflow-x: auto; }
+#main_content th, #main_content td { overflow-wrap: anywhere; }
