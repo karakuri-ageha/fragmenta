@@ -39,27 +39,27 @@ defaults:
       path: "docs/arcantia"
       type: pages
     values:
-      fragment_title: "アルカンティア断章"
+      fragment_title: "アルカンティア"
       fragment_tagline: "力は顕れ、存在は滅び、眼は世界を識る"
       fragment_home: "/docs/arcantia/"
   - scope:
       path: "docs/djenekandur"
       type: pages
     values:
-      fragment_title: "ジェネカンドゥル断章"
+      fragment_title: "ジェネカンドゥル"
       fragment_tagline: "名は生まれ、境界を渡り、痕跡を残す"
       fragment_home: "/docs/djenekandur/"
   - scope:
       path: "docs/shaotoagam"
       type: pages
     values:
-      fragment_title: "シャオトアガム断章"
+      fragment_title: "シャオトアガム"
       fragment_tagline: "時は流れるに非ず、ただ動き、境界は溶ける"
       fragment_home: "/docs/shaotoagam/"
   - scope:
       path: "docs/kiki-meisui"
       type: pages
     values:
-      fragment_title: "炁氣溟邃断章"
+      fragment_title: "炁氣溟邃"
       fragment_tagline: "ただ在り、姿を顕し、されど本質は変わらず"
       fragment_home: "/docs/kiki-meisui/"
