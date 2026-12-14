@@ -14,7 +14,7 @@
 
 ### [ジェネカンドゥル](docs/djenekandur/README.md)
 
-名の動作の記録　／　Ver 1.1
+名の動作の記録　／　Ver 1.2
 
 
 ### [シャオトアガム](docs/shaotoagam/README.md)
