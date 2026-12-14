@@ -9,28 +9,20 @@
 
 ### [アルカンティア](docs/arcantia/README.md)
 
-力は顕れ、存在は滅び、眼は世界を識る
-
 秘された存在の理──三体系の記録　／　Ver 1.1
 
 
 ### [ジェネカンドゥル](docs/djenekandur/README.md)
-
-名は生まれ、境界を渡り、痕跡を残す
 
 名の動作の記録　／　Ver 1.1
 
 
 ### [シャオトアガム](docs/shaotoagam/README.md)
 
-時は流れるに非ず、ただ動き、境界は溶ける
-
 時間の動きの記録　／　Ver 1.1
 
 
 ### [炁氣溟邃](docs/kiki-meisui/README.md)
-
-ただ在り、姿を顕し、されど本質は変わらず
 
 エネルギーの本質──粲と二軸の記録　／　Ver 1.1
 
